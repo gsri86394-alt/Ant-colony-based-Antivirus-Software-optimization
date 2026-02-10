@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Improved Ant Colony Optimization Flowchart</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #222;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .box {
+            background: #ffffff;
+            border: 2px solid #2e7d32;
+            border-radius: 10px;
+            padding: 12px 18px;
+            margin: 12px auto;
+            text-align: center;
+            width: 75%;
+            font-weight: bold;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        }
+
+        .arrow {
+            text-align: center;
+            font-size: 22px;
+            color: #444;
+        }
+
+        .loop {
+            text-align: center;
+            font-size: 14px;
+            color: #c62828;
+            font-style: italic;
+            margin: 5px 0;
+        }
+
+        .description {
+            background: #ffffff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 30px;
+            line-height: 1.6;
+        }
+
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Improved Ant Colony Optimization (ACO) Model</h1>
+
+    <div class="box">Start</div>
+    <div class="arrow">↓</div>
+
+    <div class="box">Define Problem as Graph (Nodes & Edges)</div>
+    <div class="arrow">↓</div>
+
+    <div class="box">Initialize Parameters (Ants, α, β, ρ, Iterations)</div>
+    <div class="arrow">↓</div>
+
+    <div class="box">Initialize Pheromone Levels on All Edges</div>
+    <div class="arrow">↓</div>
+
+    <div class="box">Place Ants on Starting Nodes</div>
+    <div class="arrow">↓</div>
+
+    <div class="box">Each Ant Constructs Solution Using Probability Rule</div>
+    <div class="arrow">↓</div>
+
+    <div class="box">Evaluate Fitness of All Solutions</div>
+    <div class="arrow">↓</div>
+
+    <div class="box">Update Best Solution Found So Far</div>
+    <div class="arrow">↓</div>
+
+    <div class="box">Pheromone Update (Evaporation + Deposit)</div>
+    <div class="arrow">↓</div>
+
+    <div class="box">Termination Condition Met?</div>
+    <div class="arrow">↓</div>
+
+    <div class="box">Output Best Solution</div>
+    <div class="arrow">↓</div>
+
+    <div class="box">End</div>
+
+    <div class="description">
+        <h3>Algorithm Summary</h3>
+        <p>
+            1. Represent the optimization problem as a graph.<br>
+            2. Initialize algorithm parameters and pheromone levels.<br>
+            3. Each ant builds a solution using pheromone and heuristic information.<br>
+            4. Evaluate all solutions and keep track of the best one.<br>
+            5. Update pheromones by evaporation and reinforcement of good paths.<br>
+            6. Repeat until the stopping condition (max iterations or convergence) is reached.<br>
+            7. Output the best solution found.
+        </p>
+        <p>
+            Probability Formula Used:<br>
+            <code>P<sub>ij</sub> = (τ<sub>ij</sub><sup>α</sup> · η<sub>ij</sub><sup>β</sup>) / Σ(τ<sub>ik</sub><sup>α</sup> · η<sub>ik</sub><sup>β</sup>)</code>
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
